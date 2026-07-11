@@ -1,0 +1,50 @@
+seed: 2026
+data_dir: data/demo
+interaction_file: interactions.jsonl
+item_file: items.jsonl
+semantic_embedding_file: item_semantic.npy
+anchor_file: anchor_graph.npz
+behavior_file: behavior_graph.npz
+prototype_file: prototypes.npz
+
+multimodal_model: Qwen/Qwen2.5-VL-7B-Instruct
+semantic_batch_size: 4
+semantic_max_length: 512
+
+hidden_size: 128
+num_heads: 4
+num_layers: 2
+dropout: 0.2
+max_len: 100
+short_window: 10
+
+anchor_topk: 20
+anchor_temperature: 0.07
+anchor_mix: 0.65
+behavior_window: 3
+graph_layers: 2
+graph_alpha: 0.2
+
+rho_long: 0.95
+rho_fast: 0.50
+teacher_semantic_alpha: 0.20
+next_semantic_eta: 0.10
+num_random_negatives: 128
+num_graph_negatives: 16
+
+num_prototypes: 32
+dense_user_threshold: 50
+prototype_short_cutoff: 5
+prototype_smooth_steps: 2
+prototype_smooth_alpha: 0.15
+prototype_gate_kappa: 8.0
+
+lambda_long: 0.2
+lambda_short: 0.2
+lambda_prototype: 0.1
+batch_size: 128
+epochs: 50
+learning_rate: 0.001
+weight_decay: 0.00001
+num_workers: 4
+

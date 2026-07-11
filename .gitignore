@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+data/*/item_semantic.npy
+data/*/*_graph.npz
+data/*/*.neighbors.npz
+data/*/prototypes.npz
+checkpoints/
+
